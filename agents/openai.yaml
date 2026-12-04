@@ -1,0 +1,3 @@
+interface:
+  display_name: "高精度多视图图生 3D"
+  short_description: "在本地 4090 串联多视图几何、4K PBR 贴图和可编辑资产交付"
